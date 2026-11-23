@@ -1,9 +1,9 @@
 {
-  "build": 62,
-  "version": "1.1.7",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.7/AutoTap.ipa",
-  "sha256": "8488bfaaff8fffa228c77e9b7f5a067712d4f0b4e74f018a0db899d74c5ebfde",
-  "size": 12835688,
-  "notes": "Improved ad availability.",
-  "published": "2026-11-04T01:20:32Z"
+  "build": 63,
+  "version": "1.1.8",
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.8/AutoTap.ipa",
+  "sha256": "65c88433408854c282595fde04c58b37b511c91998e10338765cccbb36ce676b",
+  "size": 12837479,
+  "notes": "Phone setup can now try the verified developer image on iOS 27.3. Physical-device testing of setup and tapping on iOS 27.3 is still pending.",
+  "published": "2026-11-23T06:55:00Z"
 }

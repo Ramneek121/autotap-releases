@@ -1,9 +1,9 @@
 {
-  "build": 63,
-  "version": "1.1.8",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.8/AutoTap.ipa",
-  "sha256": "65c88433408854c282595fde04c58b37b511c91998e10338765cccbb36ce676b",
-  "size": 12837479,
-  "notes": "Phone setup can now try the verified developer image on iOS 27.3. Physical-device testing of setup and tapping on iOS 27.3 is still pending.",
-  "published": "2026-11-23T06:55:00Z"
+  "build": 64,
+  "version": "1.1.9",
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.9/AutoTap.ipa",
+  "sha256": "3d6c0ff9480e410787245d4421be73438110369211d0ee1482d5f0159d445d6f",
+  "size": 12919587,
+  "notes": "Record taps, holds, and swipes as a macro. Play once or loop with a custom pause between repeats.",
+  "published": "2026-11-28T17:58:37Z"
 }

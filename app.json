@@ -1,9 +1,9 @@
 {
-  "build": 64,
-  "version": "1.1.9",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.9/AutoTap.ipa",
-  "sha256": "3d6c0ff9480e410787245d4421be73438110369211d0ee1482d5f0159d445d6f",
-  "size": 12919587,
-  "notes": "Record taps, holds, and swipes as a macro. Play once or loop with a custom pause between repeats.",
-  "published": "2026-11-28T17:58:37Z"
+  "build": 65,
+  "version": "1.1.10",
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.10/AutoTap.ipa",
+  "sha256": "d04e9fc2b41673e18319b9fb57514f0871a2c94286c3ef7d744a27c41fc76616",
+  "size": 12926158,
+  "notes": "Macro recording and playback are included with Monthly and Lifetime Premium.",
+  "published": "2026-11-28T20:33:49Z"
 }

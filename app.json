@@ -1,9 +1,9 @@
 {
-  "build": 69,
+  "build": 72,
   "version": "1.1.11",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.11/AutoTap.ipa",
-  "sha256": "312c63f0c73ae71a76c36fda33d1a73663a08714d3b3297f79c9b8c180109dd3",
-  "size": 13011501,
-  "notes": "WireGuard setup with automatic listening and a one-time AutoTap configuration export.",
-  "published": "2026-12-10T18:09:36Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.11-build72/AutoTap.ipa",
+  "sha256": "49bda273aaaf42f442fc65dde72151df34ffa11d708b097bc0f9d94395ba0dc8",
+  "size": 13020583,
+  "notes": "A compact two-step WireGuard guide, automatic connection checks, and setup that finishes quietly in AutoTap.",
+  "published": "2026-12-10T20:34:56Z"
 }

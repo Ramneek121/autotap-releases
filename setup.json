@@ -1,19 +1,19 @@
 {
-  "version": "1.1.18",
-  "notes": "Updates Apple Account sign-in on Mac and Windows to the iLoader 2.4.0 helper selection. Removes legacy Windows helpers from automatic selection and distinguishes Apple -80046 developer-token refusals from incorrect-password errors. Includes AutoTap 44 unchanged.",
-  "pub_date": "2026-10-22T18:57:48Z",
+  "version": "1.1.19",
+  "notes": "Updates Apple Account sign-in compatibility in the desktop installer, automatically starts fresh sign-in helper data, and handles capital letters in Apple Account email addresses. Error messages now preserve the cause without incorrectly promising that waiting an hour will fix it.\n\nExisting AutoTap Setup installations can update before Apple sign-in. Includes AutoTap 1.1.12 (build 73).\n\nMac: Developer ID signed and signed for the AutoTap updater. This release is not Apple-notarized because the saved notarization credentials are unavailable; macOS may show a verification warning.\n\nBundled iPhone app source and license information: https://github.com/Ramneek121/autotap-releases/releases/tag/app-1.1.12",
+  "pub_date": "2026-12-20T04:21:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTU5SaXBVMkc3aEgwV0lnZjZxSGJoMU5idTdnRVZza1ZqRk84N0VXMW0ybVI5OHNqUks2N0FjUnFXM0RjWkVRTVJHQldJKy9ibnJIRkgyZlJrL2dBL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjk1NDQ1CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6ClFaaFVjQktTT1YxQWZWOSt4MnRrKzBaUVlrTWF4YXU5clpETFU4YThWTWJGSTFPYkNXbytETkUyWkJ0czRwQ2hvRU1rK0xkZ2VtQUhsb05UbmVUQ0RnPT0K",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.18/AutoTap-Setup.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUozUm9rU2VNNy9MMEpJWHdDYUk4ZWdBck5Xc0xLdE96SnFkb3EvblQrc0g5a09SRnpNT0pYWStjcDJUTkpMUVJ0ZHFzV2YxSlFUbzdrbndtNVIvWFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQwNDY5CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6CjM5aFdIODd4YWZiRnZBT2E1RXJ3eXNuWTcvN1NGR2I0b3luQnF6Qm41VXJsRGhHMktyQmcyOUVIcHI4a0ZWWW96NjI3TXptSUVxRXdZV1JnbXpNQ0JRPT0K",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.19/AutoTap-Setup.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTU5SaXBVMkc3aEgwV0lnZjZxSGJoMU5idTdnRVZza1ZqRk84N0VXMW0ybVI5OHNqUks2N0FjUnFXM0RjWkVRTVJHQldJKy9ibnJIRkgyZlJrL2dBL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjk1NDQ1CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6ClFaaFVjQktTT1YxQWZWOSt4MnRrKzBaUVlrTWF4YXU5clpETFU4YThWTWJGSTFPYkNXbytETkUyWkJ0czRwQ2hvRU1rK0xkZ2VtQUhsb05UbmVUQ0RnPT0K",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.18/AutoTap-Setup.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUozUm9rU2VNNy9MMEpJWHdDYUk4ZWdBck5Xc0xLdE96SnFkb3EvblQrc0g5a09SRnpNT0pYWStjcDJUTkpMUVJ0ZHFzV2YxSlFUbzdrbndtNVIvWFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQwNDY5CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6CjM5aFdIODd4YWZiRnZBT2E1RXJ3eXNuWTcvN1NGR2I0b3luQnF6Qm41VXJsRGhHMktyQmcyOUVIcHI4a0ZWWW96NjI3TXptSUVxRXdZV1JnbXpNQ0JRPT0K",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.19/AutoTap-Setup.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUJaSXZYc3d5Mi9tOW4rYzYvc1l5Q3UyLzZDNnQvcWVvTWV6K2VqWWVpTktlaWNsRlRPTjNBT0M1YXQwZS9uSTRQaFRnOTVwa3ZmMTNhdnBsUjczSHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjk1NDQ3CWZpbGU6QXV0b1RhcC1TZXR1cC5leGUKWGp3amtEeXJKSENkWGVRbE14eEloYitNMHhVWmdhY2lGSGJmcHJFekNoNzVtdDJwWEw4cU00N2xST0gzMGIzUFl4S3FVQWRlQUhMYzJXakZEaEgwQUE9PQo=",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.18/AutoTap-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUJCakR4alBROStJRmV0bnVJUFlOa1UzOGMyOVpvUjJTZlV1TUE3RmJ4VHBDUHhjdFZpTys4bkJSMjRhRjRGUXpqT2gvaytkbmpTYlVoYU5UdzArUUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQwNDcyCWZpbGU6QXV0b1RhcC1TZXR1cC5leGUKWmRFdFNxWDBQNm9uVkRwaWFTZFAvV2dlazNMUXQvcTNUY0hudEwralBhYVU2b1hOK0ZCYUx0MFNpUDVNTzRsREgzV00yQmJPUXhrcWRDUkVGMGp0Q0E9PQo=",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.19/AutoTap-Setup.exe"
     }
   }
 }

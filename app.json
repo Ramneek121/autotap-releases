@@ -1,9 +1,9 @@
 {
-  "build": 74,
+  "build": 87,
   "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.13/AutoTap.ipa",
-  "sha256": "cdbcc1977e86cd587efb0871b088d86f6d5a4df2b657ca43898448f4e6de53dc",
-  "size": 13022070,
-  "notes": "Use one Clash Mi profile for setup, tapping and renewal on Wi-Fi. Get step-by-step pairing help in AutoTap.",
-  "published": "2026-12-23T01:31:41Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-87/AutoTap.ipa",
+  "sha256": "e56343fa2618a200826321c0691d683e79ebf5223194890283efca7785540424",
+  "size": 20326873,
+  "notes": "Set a default setup, adjust speed and stop limits faster, and use the new Premium checkout. AutoTap stops after six hours of active tapping by default. Pauses freeze the timer.",
+  "published": "2026-12-23T06:32:02Z"
 }

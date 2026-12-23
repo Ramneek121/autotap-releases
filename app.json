@@ -1,9 +1,9 @@
 {
-  "build": 88,
+  "build": 89,
   "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-88/AutoTap.ipa",
-  "sha256": "df8728d60c6a20fd1463717ad781b3bbc91db943f133870021e4b6ca28fdc84b",
-  "size": 20330578,
-  "notes": "Both Premium plans now show secure checkout by Stripe and how you\u2019ll be billed. If checkout can\u2019t open, AutoTap explains what to do next.",
-  "published": "2026-12-23T17:43:25Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-89/AutoTap.ipa",
+  "sha256": "941971cf1ecc6093ac36eabce81a1707dd2dd815be43e5f610de0ed55e490e30",
+  "size": 20330436,
+  "notes": "The Premium screen gives Stripe checkout and billing details more room, including at larger text sizes.",
+  "published": "2026-12-23T17:49:15Z"
 }

@@ -1,9 +1,9 @@
 {
-  "build": 87,
+  "build": 88,
   "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-87/AutoTap.ipa",
-  "sha256": "e56343fa2618a200826321c0691d683e79ebf5223194890283efca7785540424",
-  "size": 20326873,
-  "notes": "Set a default setup, adjust speed and stop limits faster, and use the new Premium checkout. AutoTap stops after six hours of active tapping by default. Pauses freeze the timer.",
-  "published": "2026-12-23T06:32:02Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-88/AutoTap.ipa",
+  "sha256": "df8728d60c6a20fd1463717ad781b3bbc91db943f133870021e4b6ca28fdc84b",
+  "size": 20330578,
+  "notes": "Both Premium plans now show secure checkout by Stripe and how you\u2019ll be billed. If checkout can\u2019t open, AutoTap explains what to do next.",
+  "published": "2026-12-23T17:43:25Z"
 }

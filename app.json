@@ -1,9 +1,9 @@
 {
-  "build": 89,
+  "build": 90,
   "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-89/AutoTap.ipa",
-  "sha256": "941971cf1ecc6093ac36eabce81a1707dd2dd815be43e5f610de0ed55e490e30",
-  "size": 20330436,
-  "notes": "The Premium screen gives Stripe checkout and billing details more room, including at larger text sizes.",
-  "published": "2026-12-23T17:49:15Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-90/AutoTap.ipa",
+  "sha256": "2ff4d0599a564b644ad6cf791017be900aa958017637ef6cc58fd93f821ae941",
+  "size": 20331491,
+  "notes": "The phone preview keeps its shape with cropped pictures. Tap spots and swipes stay aligned with the image.",
+  "published": "2026-12-23T18:16:18Z"
 }

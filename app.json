@@ -1,9 +1,9 @@
 {
-  "build": 90,
+  "build": 92,
   "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-90/AutoTap.ipa",
-  "sha256": "2ff4d0599a564b644ad6cf791017be900aa958017637ef6cc58fd93f821ae941",
-  "size": 20331491,
-  "notes": "The phone preview keeps its shape with cropped pictures. Tap spots and swipes stay aligned with the image.",
-  "published": "2026-12-23T18:16:18Z"
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-92/AutoTap.ipa",
+  "sha256": "a39d147c6123fc104467655244b77b93ff26fefd012779a75012ce4271d8124f",
+  "size": 20327694,
+  "notes": "Fixes Apple sign-in error -29004 during setup and renewal. AutoTap refreshes the rejected sign-in data and retries the initial request once.",
+  "published": "2026-12-26T00:04:58Z"
 }

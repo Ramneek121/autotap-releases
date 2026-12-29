@@ -1,19 +1,19 @@
 {
-  "version": "1.1.21",
-  "notes": "Fixes an Apple Account sign-in issue that could block installation with error -29004. Setup refreshes the rejected sign-in data and tries the initial request once more. If Apple still can't verify the sign-in, Setup lets you know when to try again.\n\nIncludes AutoTap 1.1.13 (build 92) for iPhone and iPad.",
-  "pub_date": "2026-12-26T00:15:17Z",
+  "version": "1.1.22",
+  "notes": "Updates Apple Account sign-in on Mac and Windows to address errors -29004 and -20970. Setup now gives specific guidance if Apple can\u2019t verify the installer.\n\nIncludes AutoTap 1.1.14 (build 93) for iPhone and iPad.",
+  "pub_date": "2026-12-29T00:18:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUsxZVdESkZBOW9GUG96OEtpTGhGTkdZWFlMTU81U0N4Mm5XeTFKdlJtUVZCSWZPNTdSUlNnMzNCSis3azFmUjNSUlJxWmh3bEwrU25uUVFVcDRyOHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQzODk2CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6ClR2TkpIa0FVMW1GdzBzaUUzN3ZIV2RTQ3BVNTJlK3F4elMyb1RJVGFpVWlVYkRqWlBkak16c0Yrdjk4TnVxQUJhY3JQVDdoZ0t5NVBoTHNLbll2U0FnPT0K",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.21/AutoTap-Setup.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUpTL25IK1JBUndsdmk0eVh1SEQ3YVVjc280MGMzYlhseDJxY0o3c2R3Vk5sYU9tSThrSE5kSEhSYXlrTDM2azF5Rm83bkhvbXBFdE9HVkhwSTZOY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDI1CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6CnhIVmpwV2pyM3JHUmlFK2M4Qis0UlhiMWpEdC91RU5hajU4Z1Q0UkptcndSZXk3OS9uOTFJMm9Qa0g3Yy9naE4wZitWMlZ5ZW1nTGlOU2RaUWJmZkF3PT0K",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.22/AutoTap-Setup.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUsxZVdESkZBOW9GUG96OEtpTGhGTkdZWFlMTU81U0N4Mm5XeTFKdlJtUVZCSWZPNTdSUlNnMzNCSis3azFmUjNSUlJxWmh3bEwrU25uUVFVcDRyOHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQzODk2CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6ClR2TkpIa0FVMW1GdzBzaUUzN3ZIV2RTQ3BVNTJlK3F4elMyb1RJVGFpVWlVYkRqWlBkak16c0Yrdjk4TnVxQUJhY3JQVDdoZ0t5NVBoTHNLbll2U0FnPT0K",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.21/AutoTap-Setup.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUpTL25IK1JBUndsdmk0eVh1SEQ3YVVjc280MGMzYlhseDJxY0o3c2R3Vk5sYU9tSThrSE5kSEhSYXlrTDM2azF5Rm83bkhvbXBFdE9HVkhwSTZOY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDI1CWZpbGU6QXV0b1RhcC1TZXR1cC5hcHAudGFyLmd6CnhIVmpwV2pyM3JHUmlFK2M4Qis0UlhiMWpEdC91RU5hajU4Z1Q0UkptcndSZXk3OS9uOTFJMm9Qa0g3Yy9naE4wZitWMlZ5ZW1nTGlOU2RaUWJmZkF3PT0K",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.22/AutoTap-Setup.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUFXWUpLR2lLUVp0YmpRL0VvU1B4ZHVHNmh2OGZuM0tqc204QmZiMnphakd6YlMwNmI1OEtEeXRWYndIZVBmTW1OVnFHbFo4M1RVdFV6RElvYklhTFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ0MDU3CWZpbGU6QXV0b1RhcC1TZXR1cC5leGUKSG5rSzRCNE1DdWJRd1JBZjRxelQ1NEJlL2pBOUVJUTBqMVh5UEdzeW92TVpwMk5WT09mNEQwald3UHdNeUtMK0FqbkNxWXdRV0FiTlc4QVZRWUtyQ2c9PQo=",
-      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.21/AutoTap-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNE9ydzBldGtqTUZhZkFuREM4M0poOU8xTFh4NFpXOFZIdzhhSlpmdzh5Z0Z0VUR3cjBVZ2hFVjRGVUJLbzg5VHJyS0ZxSFdFdkowWVR2dzBSSXpIRThYaitURHUrNmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDkxCWZpbGU6QXV0b1RhcC1TZXR1cC5leGUKV1hHdTRjMkJyQWNEUnpvZ0trNG1IMVVReU1oTzRiVE9zbGNjejlrLzlxYVNmem9qUXNRV1NRZUZnMkRsMW5QVWVYenVmS0ZEbXduYXB2SytmSUxzQ2c9PQo=",
+      "url": "https://github.com/Ramneek121/autotap-releases/releases/download/setup-1.1.22/AutoTap-Setup.exe"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "build": 92,
-  "version": "1.1.13",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-92/AutoTap.ipa",
-  "sha256": "a39d147c6123fc104467655244b77b93ff26fefd012779a75012ce4271d8124f",
-  "size": 20327694,
-  "notes": "Fixes Apple sign-in error -29004 during setup and renewal. AutoTap refreshes the rejected sign-in data and retries the initial request once.",
-  "published": "2026-12-26T00:04:58Z"
+  "build": 93,
+  "version": "1.1.14",
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-93/AutoTap.ipa",
+  "sha256": "fcba7c2cdc83c9e95df57fcf1d9c1348fe544418e36d83b956797af618778d99",
+  "size": 20329221,
+  "notes": "Updates Apple sign-in for setup and renewal to address errors -29004 and -20970. Your saved password is kept if Apple cannot verify the sign-in client.",
+  "published": "2026-12-29T00:15:01Z"
 }

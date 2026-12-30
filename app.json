@@ -1,9 +1,9 @@
 {
-  "build": 93,
-  "version": "1.1.14",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-93/AutoTap.ipa",
-  "sha256": "fcba7c2cdc83c9e95df57fcf1d9c1348fe544418e36d83b956797af618778d99",
-  "size": 20329221,
-  "notes": "Updates Apple sign-in for setup and renewal to address errors -29004 and -20970. Your saved password is kept if Apple cannot verify the sign-in client.",
-  "published": "2026-12-29T00:15:01Z"
+  "build": 95,
+  "version": "1.1.16",
+  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-95/AutoTap.ipa",
+  "sha256": "58271bed7a1bddfade6e08f73e1937bca6e68c7822c46ad75e5ca71e245e1c78",
+  "size": 20341880,
+  "notes": "With your permission, AutoTap remembers how you found us through setup and checkout for up to 30 days. Clear it in Settings \u2192 Privacy \u2192 Forget referral source. You can also scan a QR code after desktop installation to open AutoTap.",
+  "published": "2026-12-30T18:11:12Z"
 }

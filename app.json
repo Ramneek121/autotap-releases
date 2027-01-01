@@ -1,9 +1,10 @@
 {
   "build": 95,
   "version": "1.1.16",
-  "url": "https://github.com/Ramneek121/autotap-releases/releases/download/app-95/AutoTap.ipa",
+  "url": "https://getautotap.com/downloads/ios/95/AutoTap.ipa",
   "sha256": "58271bed7a1bddfade6e08f73e1937bca6e68c7822c46ad75e5ca71e245e1c78",
   "size": 20341880,
   "notes": "With your permission, AutoTap remembers how you found us through setup and checkout for up to 30 days. Clear it in Settings \u2192 Privacy \u2192 Forget referral source. You can also scan a QR code after desktop installation to open AutoTap.",
-  "published": "2026-12-30T18:11:12Z"
+  "published": "2026-12-30T18:11:12Z",
+  "source_url": "https://getautotap.com/downloads/ios/95/source"
 }
